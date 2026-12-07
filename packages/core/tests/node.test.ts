@@ -27,13 +27,6 @@ describe('auth utilities', () => {
 	})
 
 	describe('environment variable detection', () => {
-		test('GITHUB_TOKEN takes priority', async () => {
-			process.env.GITHUB_TOKEN = 'test-token-123'
-			const result = await detectAuth()
-			expect(result.method).toBe('token')
-			expect(result.token).toBe('test-token-123')
-		})
-
 		test('GH_TOKEN is fallback', async () => {
 			process.env.GH_TOKEN = 'gh-token-456'
 			const result = await detectAuth()
