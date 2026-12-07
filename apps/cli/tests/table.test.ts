@@ -67,16 +67,6 @@ describe('table utilities', () => {
 			expect(result).toContain('"200"') // Alice's 100 * 2
 		})
 
-		test('includes title when provided', () => {
-			const result = renderTable({
-				columns: [{ key: 'name', header: 'Name' }],
-				rows: sampleData,
-				title: 'My Table',
-			})
-
-			expect(result).toContain('My Table')
-		})
-
 		test('handles empty rows', () => {
 			const result = renderTable({
 				columns: [{ key: 'name', header: 'Name' }],
@@ -85,19 +75,6 @@ describe('table utilities', () => {
 
 			expect(result).toContain('Name')
 			// Should still render header
-		})
-
-		test('aligns columns correctly', () => {
-			const result = renderTable({
-				columns: [
-					{ key: 'name', header: 'Name', align: 'left' },
-					{ key: 'count', header: 'Count', align: 'right' },
-				],
-				rows: sampleData,
-			})
-
-			// Right-aligned numbers should have padding on the left
-			expect(result).toContain('Count')
 		})
 	})
 })

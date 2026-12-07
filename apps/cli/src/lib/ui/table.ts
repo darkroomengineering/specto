@@ -14,7 +14,6 @@ interface TableOptions<T> {
 	columns: TableColumn<T>[]
 	rows: T[]
 	format?: OutputFormat
-	title?: string
 }
 
 function getValue<T>(row: T, column: TableColumn<T>): string {
@@ -42,7 +41,7 @@ function padString(
 }
 
 export function renderTable<T>(options: TableOptions<T>): string {
-	const { columns, rows, format = 'table', title } = options
+	const { columns, rows, format = 'table' } = options
 
 	if (format === 'json') {
 		return JSON.stringify(rows, null, 2)
@@ -65,13 +64,6 @@ export function renderTable<T>(options: TableOptions<T>): string {
 	})
 
 	const lines: string[] = []
-
-	// Title
-	if (title) {
-		lines.push('')
-		lines.push(pc.bold(title))
-		lines.push('')
-	}
 
 	// Header
 	const headerRow = columns
