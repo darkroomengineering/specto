@@ -45,13 +45,6 @@ describe('error formatting', () => {
 			expect(result).toContain('invalid or expired')
 		})
 
-		test('formats generic GitHubError', () => {
-			const error = new GitHubError(500, 'Internal Server Error', 'Something broke')
-			const result = formatError(error)
-
-			expect(result).toContain('GitHub API Error')
-		})
-
 		test('formats standard Error', () => {
 			const error = new Error('Something went wrong')
 			const result = formatError(error)

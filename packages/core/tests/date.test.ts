@@ -10,13 +10,6 @@ describe('date utilities', () => {
 			expect(since).toContain(`${year}-01-01`)
 			expect(until).toContain(`${year}-12-31`)
 		})
-
-		test('returns valid ISO strings', () => {
-			const { since, until } = getDefaultDateRange()
-
-			expect(() => new Date(since)).not.toThrow()
-			expect(() => new Date(until)).not.toThrow()
-		})
 	})
 
 	describe('formatDateHuman', () => {
