@@ -9,7 +9,8 @@
 		"dev:vite": "vite",
 		"build": "tsc && vite build",
 		"preview": "vite preview",
-		"typecheck": "tsc --noEmit",
+		"typecheck": "tsc --noEmit && tsc -p scripts/tsconfig.json",
+		"test": "bun test scripts",
 		"tauri": "tauri",
 		"tauri:dev": "tauri dev",
 		"tauri:build": "node scripts/sync-version.js && tauri build",
@@ -34,6 +35,7 @@
 	},
 	"devDependencies": {
 		"@tauri-apps/cli": "^2.12.1",
+		"@types/bun": "^1.4.2",
 		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
 		"@vitejs/plugin-react": "^6",
