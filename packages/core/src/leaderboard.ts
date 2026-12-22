@@ -1,10 +1,7 @@
 // Shared by the web leaderboard API and the desktop app that consumes it
 
 export type LeaderboardCategory =
-	| 'developer-favorites'
-	| 'frameworks'
-	| 'databases'
-	| 'rising-stars'
+	'developer-favorites' | 'frameworks' | 'databases' | 'rising-stars'
 
 export interface OrgStats {
 	name: string

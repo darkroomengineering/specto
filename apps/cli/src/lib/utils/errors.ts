@@ -36,9 +36,9 @@ export function handleError(error: unknown): never {
 	process.exit(1)
 }
 
-// biome-ignore lint/suspicious/noExplicitAny: Commander callback types are complex
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- Commander callback types are complex
 export function wrapCommand<T extends (...args: any[]) => Promise<void>>(fn: T): T {
-	// biome-ignore lint/suspicious/noExplicitAny: Commander callback types are complex
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any -- Commander callback types are complex
 	return (async (...args: any[]) => {
 		try {
 			await fn(...args)

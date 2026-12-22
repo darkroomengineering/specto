@@ -3,7 +3,6 @@
 	"version": "1.0.1",
 	"author": "Specto",
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.15",
 		"turbo": "^2.11.7",
 		"typescript": "^5.9.3"
 	},
@@ -16,8 +15,10 @@
 		"build": "turbo build",
 		"test": "turbo test",
 		"typecheck": "turbo typecheck",
-		"lint": "biome check .",
-		"lint:fix": "biome check --write .",
+		"lint": "bun lint --no-script --threads=4 --report-unused-disable-directives --max-warnings=0",
+		"lint:fix": "bun lint --no-script --threads=4 --fix",
+		"format": "bun fmt --no-script",
+		"format:check": "bun fmt --no-script --check",
 		"clean": "turbo clean && rm -rf node_modules"
 	},
 	"workspaces": [

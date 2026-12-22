@@ -32,8 +32,10 @@ const sizeClasses = {
 // Switch Component
 // =============================================================================
 
-export interface SwitchProps
-	extends Omit<ComponentPropsWithoutRef<typeof SwitchPrimitive.Root>, 'children'> {
+export interface SwitchProps extends Omit<
+	ComponentPropsWithoutRef<typeof SwitchPrimitive.Root>,
+	'children'
+> {
 	size?: 'sm' | 'md' | 'lg'
 	label?: ReactNode
 	labelPosition?: 'left' | 'right'
@@ -78,7 +80,7 @@ export const Switch = forwardRef<HTMLButtonElement, SwitchProps>(
 		}
 
 		return (
-			// biome-ignore lint/a11y/noLabelWithoutControl: the Radix Switch root rendered inside is the control
+			// eslint-disable-next-line extra/no-label-without-control -- the Radix Switch root rendered inside is the control
 			<label
 				className={cn(
 					'inline-flex items-center gap-2 cursor-pointer',

@@ -57,6 +57,7 @@ export function Layout() {
 			localStorage.setItem('specto:recent-orgs', JSON.stringify(updated))
 			setRecentOrgs(updated)
 		}
+		// eslint-disable-next-line react-hooks/exhaustive-deps -- this effect sets recentOrgs, so depending on it would run it forever
 	}, [location.pathname, overview, notFound, recentOrgs.filter])
 
 	// Keyboard shortcut for search (CMD+K)
