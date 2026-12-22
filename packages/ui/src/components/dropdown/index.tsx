@@ -12,8 +12,9 @@ import { cn } from '../../utils/cn'
 
 const DropdownRoot = DropdownMenuPrimitive.Root
 
-export interface DropdownTriggerProps
-	extends ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Trigger> {
+export interface DropdownTriggerProps extends ComponentPropsWithoutRef<
+	typeof DropdownMenuPrimitive.Trigger
+> {
 	children: ReactNode
 }
 
@@ -37,8 +38,9 @@ DropdownTrigger.displayName = 'DropdownTrigger'
 // Content
 // =============================================================================
 
-export interface DropdownContentProps
-	extends ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Content> {
+export interface DropdownContentProps extends ComponentPropsWithoutRef<
+	typeof DropdownMenuPrimitive.Content
+> {
 	children: ReactNode
 }
 
@@ -75,8 +77,9 @@ DropdownContent.displayName = 'DropdownContent'
 // Item
 // =============================================================================
 
-export interface DropdownItemProps
-	extends ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Item> {
+export interface DropdownItemProps extends ComponentPropsWithoutRef<
+	typeof DropdownMenuPrimitive.Item
+> {
 	children: ReactNode
 	destructive?: boolean
 }
@@ -107,8 +110,9 @@ DropdownItem.displayName = 'DropdownItem'
 // Label
 // =============================================================================
 
-export interface DropdownLabelProps
-	extends ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Label> {
+export interface DropdownLabelProps extends ComponentPropsWithoutRef<
+	typeof DropdownMenuPrimitive.Label
+> {
 	children: ReactNode
 }
 
@@ -145,8 +149,9 @@ DropdownSeparator.displayName = 'DropdownSeparator'
 // Checkbox Item
 // =============================================================================
 
-export interface DropdownCheckboxItemProps
-	extends ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.CheckboxItem> {
+export interface DropdownCheckboxItemProps extends ComponentPropsWithoutRef<
+	typeof DropdownMenuPrimitive.CheckboxItem
+> {
 	children: ReactNode
 }
 

@@ -32,8 +32,10 @@ const sizeClasses = {
 // Switch Component
 // =============================================================================
 
-export interface SwitchProps
-	extends Omit<ComponentPropsWithoutRef<typeof SwitchPrimitive.Root>, 'children'> {
+export interface SwitchProps extends Omit<
+	ComponentPropsWithoutRef<typeof SwitchPrimitive.Root>,
+	'children'
+> {
 	size?: 'sm' | 'md' | 'lg'
 	label?: ReactNode
 	labelPosition?: 'left' | 'right'

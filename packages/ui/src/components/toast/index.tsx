@@ -1,7 +1,7 @@
 'use client'
 
 import type { ComponentProps } from 'react'
-import { type ExternalToast, Toaster as SonnerToaster, toast as sonnerToast } from 'sonner'
+import { type ExternalToast, toast as sonnerToast, Toaster as SonnerToaster } from 'sonner'
 
 // =============================================================================
 // Toaster Component

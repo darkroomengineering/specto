@@ -1,4 +1,4 @@
-import { Card, Stat, staggerContainer, staggerItem } from '@specto/ui'
+import { Card, staggerContainer, staggerItem, Stat } from '@specto/ui'
 import { motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
