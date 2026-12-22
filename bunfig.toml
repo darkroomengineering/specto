@@ -1,0 +1,37 @@
+[fmt]
+printWidth = 100
+tabWidth = 2
+useTabs = true
+semi = false
+singleQuote = true
+trailingComma = "es5"
+endOfLine = "lf"
+embeddedLanguageFormatting = "off"
+ignorePatterns = [
+  "**/src-tauri/gen",
+  "next-env.d.ts",
+  "*.md",
+  "*.mdx",
+  "*.markdown",
+  "*.yml",
+  "*.yaml",
+  "*.toml",
+  "*.html",
+  "*.vue",
+  "*.svelte",
+  "*.astro",
+  "*.scss",
+  "*.less",
+  "*.hbs",
+]
+
+[fmt.sortImports]
+groups = ["protocol", ["builtin", "external"], ["internal", "subpath"], "parent", ["sibling", "index"], "unknown"]
+customGroups = [{ groupName = "protocol", elementNamePattern = ["node:*", "node:*/**", "bun:*"] }]
+internalPattern = ["@/", "~/", "#", "$", "%"]
+newlinesBetween = false
+partitionByNewline = true
+
+[[fmt.overrides]]
+files = ["**/*.css"]
+options = { singleQuote = false }

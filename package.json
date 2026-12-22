@@ -16,8 +16,10 @@
 		"build": "turbo build",
 		"test": "turbo test",
 		"typecheck": "turbo typecheck",
-		"lint": "biome check .",
-		"lint:fix": "biome check --write .",
+		"lint": "biome lint . && bun run format:check",
+		"lint:fix": "biome lint --write .",
+		"format": "bun fmt --no-script",
+		"format:check": "bun fmt --no-script --check",
 		"clean": "turbo clean && rm -rf node_modules"
 	},
 	"workspaces": [
